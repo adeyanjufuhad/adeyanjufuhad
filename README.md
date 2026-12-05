@@ -20,7 +20,7 @@ const fuhad = {
     frontend: ["React","Next Js","React Native", "Expo", "Tailwind CSS", "HTML/CSS"],
     backend:  ["Node.js", "Express", "Python", "FastAPI", "Go"],
     database: ["Supabase", "MongoDB"],
-    tools:    ["Vercel", "Render", "Git"],
+    tools:    ["Vercel", "Render", "Git", "Cloudflare"],
   },
   currentlyBuilding: "products that solve real problems — whether that's Lagos or London",
   openTo:            ["fulltime roles", "freelance", "contract", "collaboration"],

@@ -19,7 +19,7 @@ const fuhad = {
   stack: {
     frontend: ["React","Next Js","React Native", "Expo", "Tailwind CSS", "HTML/CSS"],
     backend:  ["Node.js", "Express", "Python", "FastAPI", "Go"],
-    database: ["Supabase", "MongoDB"],
+    database: ["Supabase", "MongoDB", "NEON"],
     tools:    ["Vercel", "Render", "Git", "Cloudflare"],
   },
   currentlyBuilding: "products that solve real problems — whether that's Lagos or London",

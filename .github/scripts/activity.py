@@ -20,14 +20,14 @@ query($login: String!) {
 }
 """
 
-BG = "#0b0e1c"
-BORDER = "#2a2f5a"
-EMPTY = "#1a1f3d"
-SOFT = "#c9cdf0"
-DIM = "#5a64a8"
-PEACH = "#f2a68b"
-# bottom row to top row: deep lilac, lilac, peach, pale gold
-RAMP = ["#4a5287", "#5f6ab0", "#8b95dc", "#b9a0c8", "#e8a9a8", "#f2a68b", "#f8b59d", "#ffd0b0"]
+BG = "#000000"
+BORDER = "#2a2a2a"
+EMPTY = "#1c1c1c"
+SOFT = "#d4d4d4"
+DIM = "#6b6b6b"
+PEACH = "#ffffff"  # accent: white in the monochrome theme
+# bottom row to top row: dark grey up to white
+RAMP = ["#3a3a3a", "#525252", "#6b6b6b", "#8a8a8a", "#a3a3a3", "#c4c4c4", "#e0e0e0", "#ffffff"]
 
 W, H = 860, 230
 ROWS = 12
@@ -96,7 +96,7 @@ def render(days):
     if days[peak_i][1]:
         px = PAD_X + peak_i * dx
         py = TOP - 14  # the peak column is always full height
-        o.append(f'<text class="pk" x="{px:.1f}" y="{py}" font-size="11" text-anchor="middle" fill="#ffd0b0">'
+        o.append(f'<text class="pk" x="{px:.1f}" y="{py}" font-size="11" text-anchor="middle" fill="#ffffff">'
                  f'▼ {days[peak_i][1]}</text>')
 
     ly = base_y + 26

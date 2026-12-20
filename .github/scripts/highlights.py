@@ -5,7 +5,7 @@ Static: edit TILES and rerun.  Usage: python highlights.py <output.svg>
 import sys
 from xml.sax.saxutils import escape
 
-INK = {"a": "#f2a68b", "b": "#8b95dc", "c": "#ffd0b0", "d": "#4a5287"}
+INK = {"a": "#ffffff", "b": "#8a8a8a", "c": "#d4d4d4", "d": "#4a4a4a"}
 
 ICONS = {
     "cap": [
@@ -111,11 +111,11 @@ def main(path):
         x = GAP + (k % COLS) * (TW + GAP)
         y = GAP + (k // COLS) * (TH + GAP)
         o.append(f'<g class="t" style="animation-delay:{k * 120}ms">')
-        o.append(f'<rect x="{x:.1f}" y="{y}" width="{TW:.1f}" height="{TH}" rx="10" fill="#0b0e1c" stroke="#2a2f5a"/>')
+        o.append(f'<rect x="{x:.1f}" y="{y}" width="{TW:.1f}" height="{TH}" rx="10" fill="#000000" stroke="#2a2a2a"/>')
         o.append(f'<rect x="{x:.1f}" y="{y}" width="4" height="{TH}" rx="2" fill="{INK["a"] if k % 2 == 0 else INK["b"]}" opacity=".8"/>')
         o.append(f'<g class="i" style="animation-delay:{k * 0.8:.1f}s">{icon(name, x + 24, y + (TH - 8 * PX) / 2)}</g>')
-        o.append(f'<text x="{x + 94:.1f}" y="{y + 38}" font-size="16" font-weight="700" fill="#ffd0b0">{escape(title)}</text>')
-        o.append(f'<text x="{x + 94:.1f}" y="{y + 61}" font-size="13" fill="#9aa1d6">{escape(sub)}</text>')
+        o.append(f'<text x="{x + 94:.1f}" y="{y + 38}" font-size="16" font-weight="700" fill="#ffffff">{escape(title)}</text>')
+        o.append(f'<text x="{x + 94:.1f}" y="{y + 61}" font-size="13" fill="#a3a3a3">{escape(sub)}</text>')
         o.append('</g>')
     o.append('</svg>')
     with open(path, "w", encoding="utf-8") as f:

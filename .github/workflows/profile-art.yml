@@ -1,6 +1,6 @@
 name: profile art
 
-# Redraws the contribution graph and snake in the profile's navy/peach/lilac
+# Redraws the contribution graph and snake in the profile's black-and-white
 # palette and publishes them to the `output` branch, which the README links to.
 on:
   schedule:
@@ -41,8 +41,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#ffd0b0&color_dots=#161b33,#2a2f5a,#4a5287,#8b95dc,#f2a68b
-            dist/snake-light.svg?color_snake=#d97b7e&color_dots=#ebedf5,#c6c3d8,#9aa1d6,#8b95dc,#f2a08f
+            dist/snake.svg?color_snake=#ffffff&color_dots=#161616,#3a3a3a,#6b6b6b,#a3a3a3,#e0e0e0
+            dist/snake-light.svg?color_snake=#000000&color_dots=#ebebeb,#c4c4c4,#8a8a8a,#525252,#1c1c1c
 
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v4

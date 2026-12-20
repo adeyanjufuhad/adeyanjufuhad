@@ -20,17 +20,26 @@ FS = 46
 CW = FS * 0.6
 LINE_H = 70
 CY = 393 - CROP[0]  # vertical centre of the text: the dark far treeline
-NOISE = "#7781c4"
+NOISE = "#7a7a7a"
+
+
+def mono(frame):
+    """Black-and-white version of a frame: luminance, with a little extra contrast."""
+    from PIL import ImageOps
+
+    g = ImageOps.autocontrast(frame.convert("L"), cutoff=0)
+    g = g.point(lambda v: min(255, int(v * 1.15)))
+    return g.convert("RGB")
 
 
 def crop_gif(path):
-    """Crop every frame to CROP, keeping timing and the scene's exact colours."""
+    """Crop every frame to CROP and turn it black and white, keeping timing."""
     from PIL import Image, ImageSequence
 
     src = Image.open(path)
     frames, durs = [], []
     for fr in ImageSequence.Iterator(src):
-        frames.append(fr.convert("RGB").crop((0, CROP[0], W, CROP[1])))
+        frames.append(mono(fr.convert("RGB").crop((0, CROP[0], W, CROP[1]))))
         durs.append(fr.info.get("duration", 70))
     colours = sorted({c for f in frames for _, c in f.getcolors(1 << 16)})
     assert len(colours) <= 255, len(colours)
@@ -78,15 +87,15 @@ def main(gif_path, out_path):
     o.append(f'<title>{label}</title>')
     o.append('<defs>')
     o.append(f'<linearGradient id="g" gradientUnits="userSpaceOnUse" x1="{x0:.0f}" y1="0" x2="{x0 + line_w:.0f}" y2="0">'
-             f'<stop offset="0" stop-color="{sc.PEACH}"/><stop offset=".5" stop-color="#ffd0b0"/>'
-             f'<stop offset="1" stop-color="{sc.LILAC}"/></linearGradient>')
+             f'<stop offset="0" stop-color="#d4d4d4"/><stop offset=".5" stop-color="#ffffff"/>'
+             f'<stop offset="1" stop-color="#d4d4d4"/></linearGradient>')
     o.append(f'<radialGradient id="shade" cx=".5" cy=".5" r=".5">'
-             f'<stop offset="0" stop-color="#05070f" stop-opacity=".78"/>'
-             f'<stop offset=".6" stop-color="#05070f" stop-opacity=".45"/>'
-             f'<stop offset="1" stop-color="#05070f" stop-opacity="0"/></radialGradient>')
+             f'<stop offset="0" stop-color="#000000" stop-opacity=".8"/>'
+             f'<stop offset=".6" stop-color="#000000" stop-opacity=".5"/>'
+             f'<stop offset="1" stop-color="#000000" stop-opacity="0"/></radialGradient>')
     o.append(f'<filter id="glow" filterUnits="userSpaceOnUse" x="0" y="{y_top - 20}" width="{W}" height="{LINE_H + 40}">'
              '<feGaussianBlur in="SourceGraphic" stdDeviation="6" result="b"/>'
-             '<feColorMatrix in="b" type="matrix" values="1 0 0 0 0  0 .75 0 0 0  0 0 .7 0 0  0 0 0 .55 0" result="c"/>'
+             '<feColorMatrix in="b" type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 .45 0" result="c"/>'
              '<feMerge><feMergeNode in="c"/><feMergeNode in="SourceGraphic"/></feMerge></filter>')
     o.append(f'<clipPath id="win"><rect x="0" y="{y_top}" width="{W}" height="{LINE_H}"/></clipPath>')
     o.append('</defs>')

@@ -114,13 +114,14 @@ LINE_H = 56
 PAD_BOTTOM = 22
 H = HEADER_H + PROMPT_H + LINE_H + PAD_BOTTOM
 
-BG = "#0b0e1c"
-BAR = "#121733"
-PEACH = "#f2a68b"
-LILAC = "#8b95dc"
-NOISE = "#5a64a8"
-DIM = "#4a5287"
-SOFT = "#c9cdf0"
+# monochrome: black ground, white type, greys for everything in between
+BG = "#000000"
+BAR = "#141414"
+PEACH = "#ffffff"   # gradient start (kept the old names so other scripts still import them)
+LILAC = "#a3a3a3"   # gradient end
+NOISE = "#6b6b6b"
+DIM = "#525252"
+SOFT = "#d4d4d4"
 
 
 def run_spans(line):
@@ -179,7 +180,7 @@ def main(path):
 
     o.append(f'<rect width="{W}" height="{H}" rx="12" fill="{BG}"/>')
     o.append(f'<path d="M0 12a12 12 0 0 1 12-12h{W - 24}a12 12 0 0 1 12 12v{HEADER_H - 12}h-{W}z" fill="{BAR}"/>')
-    for k, c in enumerate(["#ff5f57", "#febc2e", "#28c840"]):
+    for k, c in enumerate(["#3a3a3a", "#3a3a3a", "#3a3a3a"]):
         o.append(f'<circle cx="{20 + k * 18}" cy="{HEADER_H / 2}" r="5.5" fill="{c}"/>')
     o.append(f'<text class="p" x="{W / 2}" y="{HEADER_H / 2 + 4.5}" text-anchor="middle" fill="{DIM}">fuhad@github: ~</text>')
     o.append(f'<text class="p" x="28" y="{HEADER_H + 24}"><tspan fill="{PEACH}">~</tspan>'

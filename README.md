@@ -102,6 +102,10 @@ I build for **web and mobile**, and I take product quality personally. Whether i
 </p>
 
 <p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adeyanjufuhad&background=000000&border=2a2a2a&stroke=2a2a2a&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=d4d4d4&sideLabels=d4d4d4&dates=8a8a8a" alt="GitHub streak" />
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/adeyanjufuhad/adeyanjufuhad/output/activity.svg" width="100%" alt="Contribution activity over the last 60 days" />
 </p>
 

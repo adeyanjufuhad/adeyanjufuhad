@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/adeyanjufuhad"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/adeyanju-fuhad-206802320/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://x.com/AdeyanjuFuhad"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="https://portfolio-chi-one-xbroepluj2.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://fuhad-adeyanju.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <img src="https://komarev.com/ghpvc/?username=adeyanjufuhad&style=for-the-badge&color=000000&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
@@ -18,7 +18,7 @@ const fuhad = {
   hackathons: [
     "1st — OPEN//BUILD 2026 (Ṣòwò)",
     "2nd — Devcenter Hacktober 2026 (Sova)",
-    "3rd — Developer Jam Hackathon, OAU 2026 (Kobo)",
+    "3rd — GDG OAU Builders Jam 2026 (Kobo)",
   ],
   stack: {
     frontend: ["React", "Next.js", "React Native", "Expo", "Tailwind CSS", "HTML/CSS"],
@@ -128,8 +128,8 @@ I build for **web and mobile**, and I take product quality personally. Whether i
 </p>
 
 <p align="center">
-  <a href="https://portfolio-chi-one-xbroepluj2.vercel.app/"><img src="https://img.shields.io/badge/See_my_portfolio-ffffff?style=for-the-badge&logo=vercel&logoColor=000000" alt="See my portfolio" /></a>
-  <a href="https://www.linkedin.com/in/adeyanjufuhad"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+  <a href="https://fuhad-adeyanju.vercel.app/"><img src="https://img.shields.io/badge/See_my_portfolio-ffffff?style=for-the-badge&logo=vercel&logoColor=000000" alt="See my portfolio" /></a>
+  <a href="https://www.linkedin.com/in/adeyanju-fuhad-206802320/"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
   <a href="https://x.com/AdeyanjuFuhad"><img src="https://img.shields.io/badge/Say_hi_on_X-000000?style=for-the-badge&logo=x&logoColor=white" alt="Say hi on X" /></a>
 </p>
 
